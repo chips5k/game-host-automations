@@ -5,7 +5,7 @@
   "main": "app.js",
   "dependencies": {
     "aws-sdk": "^2.930.0",
-    "axios": "^0.21.1",
+    "axios": "^1.22.0",
     "strip-color": "^0.1.0"
   }
 }
